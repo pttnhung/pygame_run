@@ -11,7 +11,7 @@ pygame.init()
 pygame.font.init()
 
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Dreamy Girl Runner")
+pygame.display.set_caption("Swinburn Runner")
 clock = pygame.time.Clock()
 
 # ================= LOAD IMAGE =================
